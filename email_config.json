@@ -1,0 +1,16 @@
+{
+  "variables": {
+      "year": 2026,
+    "moed": "midterm quiz",
+    "course": "IML"
+  },
+  "sent_column": "Sent",
+  "grade_changed_column": "שנוי ציון",
+  "spreadsheet_id": "11ZLNBVmsup4hADw-stchcjeQeUuLLkLrDLU6U1mMpyI",
+  "sheet_name": "Form Responses 1",
+  "recipient_column": "Email Address",
+  "subject": "Response to {course} {year} appeal, {moed}, question {מספר השאלה במודל (בין 1-27)}",
+  "body": "שלום {שם התלמיד.ה},\n\nתודה על הגשת הערעור על שאלה {מספר השאלה במודל (בין 1-27)}.\n\nתשובתנו לערעורך היא:\n\n*{תשובה}*",
+  "conditional_response": "ציונך יעודכן בימים הקרובים.",
+  "suffix": "בברכה\nצוות הקורס"
+}
