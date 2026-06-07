@@ -120,6 +120,10 @@ def build_email(recipient: str, subject: str, body: str) -> dict:
 def main():
     parser = argparse.ArgumentParser(description="Send or draft appeal response emails.")
     parser.add_argument(
+        "config",
+        help="Path to the JSON config file (e.g. email_config.json)",
+    )
+    parser.add_argument(
         "--send",
         action="store_true",
         help="Actually send emails. Omit to create drafts only.",
@@ -127,7 +131,7 @@ def main():
     args = parser.parse_args()
     mode = "send" if args.send else "draft"
 
-    with open("email_config.json", encoding="utf-8") as f:
+    with open(args.config, encoding="utf-8") as f:
         config = json.load(f)
 
     spreadsheet_id = config["spreadsheet_id"]
